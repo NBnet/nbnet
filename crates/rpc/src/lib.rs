@@ -140,7 +140,7 @@ fn dispatch(state: &EvmRpcState, req: &JsonRpcRequest) -> JsonRpcResponse {
         ),
         "web3_clientVersion" => JsonRpcResponse::ok(
             req.id.clone(),
-            serde_json::Value::String("nbnet/0.1.1".to_string()),
+            serde_json::Value::String("nbnet/0.1.2".to_string()),
         ),
 
         // --- Block ---

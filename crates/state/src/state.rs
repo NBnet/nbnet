@@ -351,11 +351,7 @@ impl EvmState {
 
     /// Compute the current state root hash.
     pub fn state_root(&mut self) -> [u8; 32] {
-        let root = self.state_trie.root_hash().unwrap_or_default();
-        let mut arr = [0u8; 32];
-        let len = root.len().min(32);
-        arr[..len].copy_from_slice(&root[..len]);
-        arr
+        self.state_trie.root_hash()
     }
 
     /// Get account balance (reads from cache first, then vsdb).

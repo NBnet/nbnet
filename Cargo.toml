@@ -11,7 +11,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 license = "GPL-3.0-only"
 repository = "https://github.com/NBnet/nbnet"
@@ -27,10 +27,7 @@ postcard = { version = "1.2.0", features = ["alloc"] }
 blake3 = "1.8.8"
 ed25519-dalek = { version = "3.0.0", features = ["serde", "rand_core", "batch"] }
 rand = "0.10.4"
-# hotmint 0.8.15 links vsdb 17. Its block store uses that crate's process-wide
-# universe, so this requirement has to resolve to the same major. 17.0.21 is
-# the newest release that still unifies with it.
-vsdb = "17.0.21"
+vsdb = "19.0.4"
 revm = { version = "43.0.3", default-features = false, features = ["std"] }
 alloy-primitives = { version = "1.7.3", features = ["serde"] }
 alloy-rlp = "0.3.17"
@@ -53,13 +50,12 @@ tower-http = { version = "0.7.1", features = ["cors"] }
 parking_lot = "0.13.0"
 criterion = { version = "0.8.2", features = ["html_reports"] }
 
-# Latest hotmint crates published on crates.io.
-hotmint = "0.8.15"
-hotmint-types = "0.8.15"
-hotmint-crypto = "0.8.15"
-hotmint-consensus = "0.8.15"
-hotmint-mempool = "0.8.15"
-hotmint-mgmt = "0.8.15"
+hotmint = "0.9.0"
+hotmint-types = "0.9.0"
+hotmint-crypto = "0.9.0"
+hotmint-consensus = "0.9.0"
+hotmint-mempool = "0.9.0"
+hotmint-mgmt = "0.9.0"
 
 # nbnet crates
 nbnet-types = { path = "crates/types" }
