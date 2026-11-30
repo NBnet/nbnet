@@ -27,7 +27,7 @@ postcard = { version = "1.2.0", features = ["alloc"] }
 blake3 = "1.8.8"
 ed25519-dalek = { version = "3.0.0", features = ["serde", "rand_core", "batch"] }
 rand = "0.10.4"
-vsdb = "19.0.4"
+vsdb = "19.0.5"
 revm = { version = "43.0.3", default-features = false, features = ["std"] }
 alloy-primitives = { version = "1.7.3", features = ["serde"] }
 alloy-rlp = "0.3.17"
