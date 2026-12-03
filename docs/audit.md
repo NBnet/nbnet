@@ -1,10 +1,11 @@
 # Audit Findings
 
-> Maintained by $x-fix, $x-commit and $x-overhaul.
+> Maintained by `$x-review`, `$x-fix`, `$x-commit` and `$x-overhaul`.
+> Entry format and severities: [project guide](../AGENTS.md).
 
 ## Open
 
-*(No open findings)*
+*None.*
 
 ---
 
@@ -22,14 +23,8 @@
 - **What**: The parent hash passed to state is `B256::ZERO`, so contracts that call `BLOCKHASH` do not see the real parent.
 - **Reason**: Every node does the same thing, so `app_hash` still agrees. Supplying the real parent requires the consensus block hash at execution time. Not a fork between honest nodes.
 
-## Resolved — Overhaul (2026-11-16)
-
-### [HIGH] state: storage writes did not change app_hash
-- **Where**: `EvmState::flush_cache_to_vsdb`, `from_genesis`
-- **Resolution**: Each storage slot is inserted into the state trie under `0x01 || address || slot`. Account keys stay 20 bytes, so the two namespaces do not collide.
-
-### [MEDIUM] rpc: receipts were indexed by push order, not block height
-- **Where**: `EvmExecutor` receipt list, `eth_getLogs`, `eth_getBlockByNumber`
-- **Resolution**: Receipts are a `BTreeMap` keyed by block height.
-
 ---
+
+## Rejected
+
+*None.*
