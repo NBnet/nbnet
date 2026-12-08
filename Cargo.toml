@@ -37,7 +37,7 @@ alloy-signer = "2.6.1"
 alloy-signer-local = "2.6.1"
 alloy-network = "2.6.1"
 k256 = { version = "0.14.0", features = ["ecdsa"] }
-litep2p = "0.17.0"
+litep2p = "0.18.0"
 async-trait = "0.1.92"
 futures = "0.3.34"
 serde_json = "1.0.154"
